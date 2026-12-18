@@ -246,7 +246,7 @@ tests/
 ### Property-Based Testing
 - Generate random valid versions and ranges
 - Test properties like transitivity, reflexivity
-- Mutation testing with Infection
+- Mutation testing with Pest
 
 ### Test Categories
 ```php
@@ -339,7 +339,7 @@ final readonly class SieveConfiguration
 - **PHPStan Level 9**: Maximum static analysis
 - **PHP-CS-Fixer**: Code style enforcement (PSR-12)
 - **Rector**: Automated refactoring and PHP version updates
-- **Infection**: Mutation testing for test quality
+- **Pest** (`composer mutate`): Mutation testing for test quality
 - **Composer Normalize**: Normalize composer.json
 
 ### Git Hooks & CI/CD

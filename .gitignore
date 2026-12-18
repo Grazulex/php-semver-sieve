@@ -38,8 +38,6 @@ clover.xml
 # PHPStan
 phpstan-baseline.neon
 
-# Infection
-infection.json
 
 # Rector
 rector-cache/

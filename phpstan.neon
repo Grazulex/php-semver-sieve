@@ -11,3 +11,8 @@ parameters:
     ignoreErrors:
         # Pest specific - ignore $this usage in test files
         - '#Undefined variable: \$this#'
+
+        # Pest 3: properties set in beforeEach() are dynamic on the test case
+        -
+            message: '#Access to an undefined property PHPUnit\\Framework\\TestCase::\$#'
+            path: tests

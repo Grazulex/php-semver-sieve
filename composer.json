@@ -25,8 +25,7 @@
     "require-dev": {
         "ergebnis/composer-normalize": "^2.42",
         "friendsofphp/php-cs-fixer": "^3.59",
-        "infection/infection": "^0.28",
-        "pestphp/pest": "^2.34",
+        "pestphp/pest": "^3.0",
         "phpstan/phpstan": "^1.10",
         "rector/rector": "^1.1"
     },
@@ -45,30 +44,29 @@
     "config": {
         "allow-plugins": {
             "ergebnis/composer-normalize": true,
-            "infection/extension-installer": true,
             "pestphp/pest-plugin": true
         },
-        "sort-packages": true,
         "policy": {
             "cooldown": {
                 "period": "3 days",
                 "ignore": {
-                    "symfony/*": "Correctifs de sécurité de Symfony",
+                    "illuminate/*": "Composants du framework",
                     "laravel/*": "Éditeur du framework",
-                    "illuminate/*": "Composants du framework"
+                    "symfony/*": "Correctifs de sécurité de Symfony"
                 }
             }
-        }
+        },
+        "sort-packages": true
     },
     "scripts": {
         "ci": [
             "@composer normalize --dry-run",
             "@quality",
-            "@infection"
+            "@mutate"
         ],
         "cs-check": "php-cs-fixer fix --dry-run --diff",
         "cs-fix": "php-cs-fixer fix",
-        "infection": "infection",
+        "mutate": "pest --mutate --everything --covered-only --min=50",
         "quality": [
             "@cs-check",
             "@stan",
