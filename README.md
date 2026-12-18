@@ -429,7 +429,7 @@ Each class has one clear purpose:
 - **Unit tests** for all components
 - **Integration tests** for end-to-end scenarios  
 - **Property-based testing** for edge cases
-- **Mutation testing** with Infection
+- **Mutation testing** with Pest
 
 ### Quality Tools
 - **PHPStan Level 6** - Static analysis
@@ -445,7 +445,7 @@ composer quality
 composer test          # Run tests
 composer stan          # Static analysis  
 composer cs-fix         # Fix code style
-composer infection      # Mutation testing
+composer mutate         # Mutation testing
 ```
 
 ## 💼 Real-World Use Cases
@@ -545,7 +545,7 @@ composer stan                 # PHPStan static analysis
 composer cs-check             # Check code style
 composer cs-fix               # Fix code style issues
 composer rector               # Modernize code  
-composer infection            # Mutation testing
+composer mutate               # Mutation testing
 
 # Combined
 composer quality              # Full quality check suite
@@ -667,7 +667,7 @@ copies or substantial portions of the Software.
 - **PHP 8.2+** - Modern PHP with latest features
 - **Pest** - Elegant PHP testing framework
 - **PHPStan** - Static analysis for type safety
-- **Infection** - Mutation testing for test quality
+- **Pest** - Mutation testing for test quality (`pest --mutate`)
 - **PHP-CS-Fixer** - Code style automation
 - **GitHub Actions** - Continuous integration
 
