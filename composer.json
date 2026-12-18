@@ -48,7 +48,17 @@
             "infection/extension-installer": true,
             "pestphp/pest-plugin": true
         },
-        "sort-packages": true
+        "sort-packages": true,
+        "policy": {
+            "cooldown": {
+                "period": "3 days",
+                "ignore": {
+                    "symfony/*": "Correctifs de sécurité de Symfony",
+                    "laravel/*": "Éditeur du framework",
+                    "illuminate/*": "Composants du framework"
+                }
+            }
+        }
     },
     "scripts": {
         "ci": [
